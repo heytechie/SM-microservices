@@ -1,0 +1,86 @@
+{"level":"info","message":"Received POST /api/auth/register","service":"identity-service","timestamp":"2026-06-06T20:45:21.304Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T20:45:21.309Z"}
+{"level":"info","message":"Registering user(registerUser endpoint)","service":"identity-service","timestamp":"2026-06-06T20:45:21.314Z"}
+{"level":"warn","message":"User already exists","service":"identity-service","timestamp":"2026-06-06T20:45:21.356Z"}
+{"level":"info","message":"Received POST /api/auth/register","service":"identity-service","timestamp":"2026-06-06T20:45:28.914Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T20:45:28.914Z"}
+{"level":"info","message":"Registering user(registerUser endpoint)","service":"identity-service","timestamp":"2026-06-06T20:45:28.916Z"}
+{"0":"\"","1":"e","10":"s","11":"t","12":" ","13":"b","14":"e","15":" ","16":"a","17":" ","18":"v","19":"a","2":"m","20":"l","21":"i","22":"d","23":" ","24":"e","25":"m","26":"a","27":"i","28":"l","3":"a","4":"i","5":"l","6":"\"","7":" ","8":"m","9":"u","level":"warn","message":"Validation error","service":"identity-service","timestamp":"2026-06-06T20:45:28.922Z"}
+{"level":"info","message":"Received POST /api/auth/register","service":"identity-service","timestamp":"2026-06-06T20:45:39.708Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T20:45:39.709Z"}
+{"level":"info","message":"Registering user(registerUser endpoint)","service":"identity-service","timestamp":"2026-06-06T20:45:39.712Z"}
+{"0":"\"","1":"e","10":"s","11":"t","12":" ","13":"b","14":"e","15":" ","16":"a","17":" ","18":"v","19":"a","2":"m","20":"l","21":"i","22":"d","23":" ","24":"e","25":"m","26":"a","27":"i","28":"l","3":"a","4":"i","5":"l","6":"\"","7":" ","8":"m","9":"u","level":"warn","message":"Validation error","service":"identity-service","timestamp":"2026-06-06T20:45:39.714Z"}
+{"level":"info","message":"Received POST /api/auth/register","service":"identity-service","timestamp":"2026-06-06T20:45:49.813Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T20:45:49.816Z"}
+{"level":"info","message":"Registering user(registerUser endpoint)","service":"identity-service","timestamp":"2026-06-06T20:45:49.818Z"}
+{"level":"warn","message":"User already exists","service":"identity-service","timestamp":"2026-06-06T20:45:49.858Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T20:49:47.411Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:38:57.530Z"}
+{"level":"info","message":"Received POST /api/auth/register","service":"identity-service","timestamp":"2026-06-06T21:39:14.404Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T21:39:14.405Z"}
+{"level":"info","message":"Registering user(registerUser endpoint)","service":"identity-service","timestamp":"2026-06-06T21:39:14.409Z"}
+{"level":"warn","message":"User already exists","service":"identity-service","timestamp":"2026-06-06T21:39:14.456Z"}
+{"level":"info","message":"Received POST /api/auth/register","service":"identity-service","timestamp":"2026-06-06T21:39:27.965Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T21:39:27.965Z"}
+{"level":"info","message":"Registering user(registerUser endpoint)","service":"identity-service","timestamp":"2026-06-06T21:39:27.966Z"}
+{"level":"warn","message":"User already exists","service":"identity-service","timestamp":"2026-06-06T21:39:28.005Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:14.395Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:18.605Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:29.101Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:31.981Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:48.391Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:56.357Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:58.392Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:42:59.956Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:01.676Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:03.243Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:08.459Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:14.842Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:20.677Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:24.000Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:24.980Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:26.069Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:34.719Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:43:40.866Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:45:19.621Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:46:21.994Z"}
+{"level":"info","message":"Received POST /api/auth/login","service":"identity-service","timestamp":"2026-06-06T21:46:30.703Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T21:46:30.704Z"}
+{"level":"info","message":"Logging in user(loginUser endpoint)","service":"identity-service","timestamp":"2026-06-06T21:46:30.705Z"}
+{"level":"error","message":"Error occurred while logging in user Cannot destructure property 'error' of 'validateUserLogin(...)' as it is undefined.","service":"identity-service","stack":"TypeError: Cannot destructure property 'error' of 'validateUserLogin(...)' as it is undefined.\n    at loginUser (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\src\\controller\\identityController.js:59:16)\n    at Layer.handleRequest (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:295:15\n    at processParams (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:582:12)\n    at next (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:291:5)\n    at router.handle (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:186:3)","timestamp":"2026-06-06T21:46:30.707Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:46:57.741Z"}
+{"level":"info","message":"Received POST /api/auth/login","service":"identity-service","timestamp":"2026-06-06T21:46:59.700Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-06T21:46:59.700Z"}
+{"level":"info","message":"Logging in user(loginUser endpoint)","service":"identity-service","timestamp":"2026-06-06T21:46:59.702Z"}
+{"buffer":{"data":[106,36,134,185,192,123,128,80,162,59,30,140],"type":"Buffer"},"level":"info","message":"Access token generated successfully for user","service":"identity-service","timestamp":"2026-06-06T21:46:59.791Z"}
+{"buffer":{"data":[106,36,134,185,192,123,128,80,162,59,30,140],"type":"Buffer"},"level":"info","message":"Refresh token generated and stored successfully for user","service":"identity-service","timestamp":"2026-06-06T21:46:59.837Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:47:23.966Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:47:30.772Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-06T21:47:57.422Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-07T08:26:39.137Z"}
+{"level":"info","message":"Received POST /api/auth/login","service":"identity-service","timestamp":"2026-06-07T08:28:01.001Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-07T08:28:01.001Z"}
+{"level":"info","message":"Logging in user(loginUser endpoint)","service":"identity-service","timestamp":"2026-06-07T08:28:01.004Z"}
+{"buffer":{"data":[106,36,134,185,192,123,128,80,162,59,30,140],"type":"Buffer"},"level":"info","message":"Access token generated successfully for user","service":"identity-service","timestamp":"2026-06-07T08:28:01.097Z"}
+{"buffer":{"data":[106,36,134,185,192,123,128,80,162,59,30,140],"type":"Buffer"},"level":"info","message":"Refresh token generated and stored successfully for user","service":"identity-service","timestamp":"2026-06-07T08:28:01.145Z"}
+{"level":"info","message":"Received POST /api/auth/refresh-token","service":"identity-service","timestamp":"2026-06-07T08:28:59.980Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-07T08:28:59.980Z"}
+{"level":"info","message":"Generating refresh token endpoint","service":"identity-service","timestamp":"2026-06-07T08:28:59.981Z"}
+{"level":"error","message":"Error occurred while generating refresh token RefreshToken is not defined","service":"identity-service","stack":"ReferenceError: RefreshToken is not defined\n    at refreshTokenGen (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\src\\controller\\identityController.js:108:27)\n    at Layer.handleRequest (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:295:15\n    at processParams (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:582:12)\n    at next (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:291:5)\n    at router.handle (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:186:3)","timestamp":"2026-06-07T08:28:59.981Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-07T08:30:54.177Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-07T08:30:57.088Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-07T08:31:04.317Z"}
+{"level":"info","message":"Received POST /api/auth/refresh-token","service":"identity-service","timestamp":"2026-06-07T08:31:19.581Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-07T08:31:19.581Z"}
+{"level":"info","message":"Generating refresh token endpoint","service":"identity-service","timestamp":"2026-06-07T08:31:19.583Z"}
+{"level":"error","message":"Error occurred while generating refresh token RefreshToken is not defined","service":"identity-service","stack":"ReferenceError: RefreshToken is not defined\n    at refreshTokenGen (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\src\\controller\\identityController.js:108:27)\n    at Layer.handleRequest (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at next (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\route.js:157:13)\n    at Route.dispatch (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\route.js:117:3)\n    at handle (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:435:11)\n    at Layer.handleRequest (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\lib\\layer.js:152:17)\n    at D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:295:15\n    at processParams (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:582:12)\n    at next (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:291:5)\n    at router.handle (D:\\Backend-intermediate\\Social-media-microservices\\identity-service\\node_modules\\router\\index.js:186:3)","timestamp":"2026-06-07T08:31:19.583Z"}
+{"level":"info","message":"Identity service running on port 3001","service":"identity-service","timestamp":"2026-06-07T08:35:40.346Z"}
+{"level":"info","message":"Received POST /api/auth/refresh-token","service":"identity-service","timestamp":"2026-06-07T08:36:28.603Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-07T08:36:28.604Z"}
+{"level":"info","message":"Generating refresh token endpoint","service":"identity-service","timestamp":"2026-06-07T08:36:28.607Z"}
+{"level":"warn","message":"Refresh token is required","service":"identity-service","timestamp":"2026-06-07T08:36:28.608Z"}
+{"level":"info","message":"Received POST /api/auth/refresh-token","service":"identity-service","timestamp":"2026-06-07T08:36:39.675Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-07T08:36:39.675Z"}
+{"level":"info","message":"Generating refresh token endpoint","service":"identity-service","timestamp":"2026-06-07T08:36:39.676Z"}
+{"buffer":{"data":[106,36,134,185,192,123,128,80,162,59,30,140],"type":"Buffer"},"level":"info","message":"Access token generated successfully for user","service":"identity-service","timestamp":"2026-06-07T08:36:39.756Z"}
+{"buffer":{"data":[106,36,134,185,192,123,128,80,162,59,30,140],"type":"Buffer"},"level":"info","message":"Refresh token generated and stored successfully for user","service":"identity-service","timestamp":"2026-06-07T08:36:39.799Z"}

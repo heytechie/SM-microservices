@@ -1,0 +1,11 @@
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:22:44.239Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:29:35.254Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:30:39.922Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:31:58.525Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:33:04.075Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:37:07.168Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-06T21:37:39.773Z"}
+{"level":"error","message":"Proxy error code: ECONNREFUSED","service":"identity-service","timestamp":"2026-06-06T21:38:39.461Z"}
+{"level":"error","message":"Proxy error message: ","service":"identity-service","timestamp":"2026-06-06T21:38:39.461Z"}
+{"level":"error","message":"Proxy error stack: AggregateError [ECONNREFUSED]: \n    at internalConnectMultiple (node:net:1134:18)\n    at afterConnectMultiple (node:net:1715:7)","service":"identity-service","timestamp":"2026-06-06T21:38:39.462Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-07T08:31:59.670Z"}

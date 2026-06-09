@@ -1,0 +1,15 @@
+/post-service/.env
+/post-service/node_modules
+/post-service/dist
+/identity-service/.env
+/identity-service/node_modules
+/identity-service/dist
+/api-gateway/.env
+/api-gateway/node_modules
+/api-gateway/dist
+/media-service/.env
+/media-service/node_modules
+/media-service/dist
+/search-service/.env
+/search-service/node_modules
+/search-service/dist
