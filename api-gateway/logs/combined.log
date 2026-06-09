@@ -98,3 +98,195 @@
 {"level":"info","message":"Received POST /v1/auth/refresh-token","service":"identity-service","timestamp":"2026-06-07T08:36:39.674Z"}
 {"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-07T08:36:39.674Z"}
 {"level":"info","message":"Response recieved from identity service: 200","service":"identity-service","timestamp":"2026-06-07T08:36:39.839Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:05:23.155Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:05:23.157Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:05:23.157Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:08:59.697Z"}
+{"level":"info","message":"Request Body: undefined","service":"identity-service","timestamp":"2026-06-09T00:08:59.698Z"}
+{"level":"info","message":"Response recieved from post service: 500","service":"identity-service","timestamp":"2026-06-09T00:08:59.721Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:16:39.943Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:16:39.944Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:16:39.945Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:16:50.371Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:16:50.373Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:16:50.373Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:16:52.515Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:16:52.517Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:16:52.517Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:16:57.092Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:16:57.094Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:16:57.094Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:16:59.789Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:16:59.790Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:16:59.790Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:01.807Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:01.809Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:01.810Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:10.664Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:10.665Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:10.665Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:12.967Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:12.969Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:12.970Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:17.827Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:17.829Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:17.829Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:19.826Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:19.829Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:19.830Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:46.942Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:46.944Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:46.944Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:50.396Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:50.398Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:50.398Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:57.147Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:57.148Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:57.149Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:17:59.364Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:17:59.365Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:17:59.366Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:01.940Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:01.942Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:01.942Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:03.010Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:03.016Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:03.016Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:08.701Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:08.703Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:08.703Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:11.859Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:11.860Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:11.860Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:17.092Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:17.093Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:17.094Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:34.144Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:34.145Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:34.146Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:37.895Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:37.897Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:37.897Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:42.650Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:42.651Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:42.651Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:50.845Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:50.846Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:50.847Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:52.591Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:52.593Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:52.593Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:55.218Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:55.219Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:55.220Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:18:58.863Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:18:58.864Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:18:58.865Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:19:00.757Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:19:00.758Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:19:00.759Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:19:01.922Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:19:01.924Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:19:01.924Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:19:03.260Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:19:03.262Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:19:03.262Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:19:05.244Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:19:05.246Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:19:05.246Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:19:19.541Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:19:19.543Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:19:19.543Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:19:36.359Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:19:36.361Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:19:36.361Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:20:46.858Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:20:46.860Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:20:46.860Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:20:50.719Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:20:50.720Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:20:50.721Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:05.953Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:05.954Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:05.955Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:07.693Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:07.694Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:07.696Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:24.304Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:24.306Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:24.306Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:33.014Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:33.015Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:33.015Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:35.744Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:35.746Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:35.746Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:38.523Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:38.526Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:38.529Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:21:39.730Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:21:39.731Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:21:39.732Z"}
+{"level":"info","message":"Received POST /v1/auth/login","service":"identity-service","timestamp":"2026-06-09T00:23:13.462Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:23:13.462Z"}
+{"level":"info","message":"Response recieved from identity service: 200","service":"identity-service","timestamp":"2026-06-09T00:23:13.641Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:24:43.477Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:24:43.477Z"}
+{"level":"warn","message":"Unauthorized access attempt without valid token","service":"identity-service","timestamp":"2026-06-09T00:24:43.478Z"}
+{"level":"info","message":"Received POST /v1/auth/login","service":"identity-service","timestamp":"2026-06-09T00:26:58.923Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:26:58.923Z"}
+{"level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:26:58.925Z"}
+{"level":"info","message":"Received POST /v1/auth/login","service":"identity-service","timestamp":"2026-06-09T00:27:09.774Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:27:09.775Z"}
+{"level":"info","message":"Response recieved from identity service: 200","service":"identity-service","timestamp":"2026-06-09T00:27:09.936Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:27:33.888Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:27:33.889Z"}
+{"0":"I","1":"n","10":"l","11":"u","12":"e","13":" ","14":"\"","15":"u","16":"n","17":"d","18":"e","19":"f","2":"v","20":"i","21":"n","22":"e","23":"d","24":"\"","25":" ","26":"f","27":"o","28":"r","29":" ","3":"a","30":"h","31":"e","32":"a","33":"d","34":"e","35":"r","36":" ","37":"\"","38":"x","39":"-","4":"l","40":"u","41":"s","42":"e","43":"r","44":"-","45":"i","46":"d","47":"\"","5":"i","6":"d","7":" ","8":"v","9":"a","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:27:33.891Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:29:22.790Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:29:22.790Z"}
+{"0":"I","1":"n","10":"l","11":"u","12":"e","13":" ","14":"\"","15":"u","16":"n","17":"d","18":"e","19":"f","2":"v","20":"i","21":"n","22":"e","23":"d","24":"\"","25":" ","26":"f","27":"o","28":"r","29":" ","3":"a","30":"h","31":"e","32":"a","33":"d","34":"e","35":"r","36":" ","37":"\"","38":"x","39":"-","4":"l","40":"u","41":"s","42":"e","43":"r","44":"-","45":"i","46":"d","47":"\"","5":"i","6":"d","7":" ","8":"v","9":"a","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:29:22.792Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:29:57.318Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:29:57.320Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:29:57.321Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:29:58.965Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:29:58.967Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:29:58.967Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:30:00.504Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:30:00.504Z"}
+{"0":"I","1":"n","10":"l","11":"u","12":"e","13":" ","14":"\"","15":"u","16":"n","17":"d","18":"e","19":"f","2":"v","20":"i","21":"n","22":"e","23":"d","24":"\"","25":" ","26":"f","27":"o","28":"r","29":" ","3":"a","30":"h","31":"e","32":"a","33":"d","34":"e","35":"r","36":" ","37":"\"","38":"x","39":"-","4":"l","40":"u","41":"s","42":"e","43":"r","44":"-","45":"i","46":"d","47":"\"","5":"i","6":"d","7":" ","8":"v","9":"a","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:30:00.508Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:30:08.985Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:30:08.987Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:30:08.987Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:30:10.094Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:30:10.094Z"}
+{"0":"I","1":"n","10":"l","11":"u","12":"e","13":" ","14":"\"","15":"u","16":"n","17":"d","18":"e","19":"f","2":"v","20":"i","21":"n","22":"e","23":"d","24":"\"","25":" ","26":"f","27":"o","28":"r","29":" ","3":"a","30":"h","31":"e","32":"a","33":"d","34":"e","35":"r","36":" ","37":"\"","38":"x","39":"-","4":"l","40":"u","41":"s","42":"e","43":"r","44":"-","45":"i","46":"d","47":"\"","5":"i","6":"d","7":" ","8":"v","9":"a","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:30:10.097Z"}
+{"level":"info","message":"API Gateway running on port 3000","service":"identity-service","timestamp":"2026-06-09T00:30:29.891Z"}
+{"level":"info","message":"Identity service URL: http://localhost:3001","service":"identity-service","timestamp":"2026-06-09T00:30:29.899Z"}
+{"level":"info","message":"Post service URL: http://localhost:3002","service":"identity-service","timestamp":"2026-06-09T00:30:29.900Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:30:33.841Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:30:33.842Z"}
+{"level":"info","message":"Response recieved from post service: 500","service":"identity-service","timestamp":"2026-06-09T00:30:33.851Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:30:55.503Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:30:55.503Z"}
+{"level":"info","message":"Response recieved from post service: 500","service":"identity-service","timestamp":"2026-06-09T00:30:55.507Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:31:26.782Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:31:26.782Z"}
+{"0":"s","1":"o","10":"g","11":" ","12":"u","13":"p","2":"c","3":"k","4":"e","5":"t","6":" ","7":"h","8":"a","9":"n","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:32:29.118Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:32:34.199Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:32:34.199Z"}
+{"0":"s","1":"o","10":"g","11":" ","12":"u","13":"p","2":"c","3":"k","4":"e","5":"t","6":" ","7":"h","8":"a","9":"n","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:32:43.467Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:32:45.782Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:32:45.783Z"}
+{"0":"s","1":"o","10":"g","11":" ","12":"u","13":"p","2":"c","3":"k","4":"e","5":"t","6":" ","7":"h","8":"a","9":"n","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:32:49.799Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:34:25.950Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:34:25.950Z"}
+{"0":"s","1":"o","10":"g","11":" ","12":"u","13":"p","2":"c","3":"k","4":"e","5":"t","6":" ","7":"h","8":"a","9":"n","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:34:34.905Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:35:01.682Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:35:01.682Z"}
+{"0":"s","1":"o","10":"g","11":" ","12":"u","13":"p","2":"c","3":"k","4":"e","5":"t","6":" ","7":"h","8":"a","9":"n","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:35:12.156Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:35:12.998Z"}
+{"level":"info","message":"Request Body: undefined","service":"identity-service","timestamp":"2026-06-09T00:35:12.998Z"}
+{"0":"s","1":"o","10":"g","11":" ","12":"u","13":"p","2":"c","3":"k","4":"e","5":"t","6":" ","7":"h","8":"a","9":"n","level":"error","message":"Proxy error","service":"identity-service","timestamp":"2026-06-09T00:35:15.996Z"}
+{"level":"info","message":"Received POST /v1/posts/create","service":"identity-service","timestamp":"2026-06-09T00:37:37.624Z"}
+{"level":"info","message":"Request Body: [object Object]","service":"identity-service","timestamp":"2026-06-09T00:37:37.624Z"}
+{"level":"info","message":"Response recieved from post service: 201","service":"identity-service","timestamp":"2026-06-09T00:37:37.696Z"}

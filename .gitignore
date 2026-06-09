@@ -1,6 +1,7 @@
 /post-service/.env
 /post-service/node_modules
 /post-service/dist
+post-service\logs
 /identity-service/.env
 /identity-service/node_modules
 /identity-service/dist

@@ -11,7 +11,7 @@ const redisClient = new Redis(process.env.REDIS_URL);
 const proxy = require('express-http-proxy');
 const errorHandler = require('./middleware/errorHandler');
 const app = express();
-
+const validateToken = require('./middleware/auth.middleware');
 // Middleware
 app.use(helmet());
 app.use(cors());
@@ -66,10 +66,11 @@ app.use('/v1/auth', proxy(process.env.IDENTITY_SERVICE_URL, {
         return proxyResData;
     }
 }));
-app.use('/v1/posts', proxy(process.env.POST_SERVICE_URL, {
+app.use('/v1/posts', validateToken, proxy(process.env.POST_SERVICE_URL, {
     ...proxyOptions,
     proxyReqOptDecorator:(proxyReqOpts, srcReq)=>{
         proxyReqOpts.headers["content-type"] = "application/json";
+        proxyReqOpts.headers["x-user-id"] = srcReq.user.userId;
         return proxyReqOpts;
     },
     userResDecorator:(proxyRes, proxyResData, userReq, userRes)=>{

@@ -3,6 +3,7 @@ const {validateUserRegistration,validateUserLogin} = require('../utils/validatio
 const User = require('../models/user.model')
 const generateToken = require('../utils/generateToken');
 const RefreshToken = require('../models/refreshToken');
+const cookies = require('cookie-parser');
 //user registration
 const registerUser = async (req,res)=>{
     logger.info('Registering user(registerUser endpoint)');
@@ -39,6 +40,12 @@ const registerUser = async (req,res)=>{
 
          const {accessToken, refreshToken} = await generateToken(newUser);
 
+         res.cookie('accessToken', accessToken, {
+            httpOnly: true,
+            secure: process.env.NODE_ENV === 'production',
+            sameSite: 'strict',
+            maxAge: 15 * 60 * 1000 // 15 minutes
+         });
          res.status(201).json({
             success : true,
             message :'User registered successfully',
@@ -82,6 +89,12 @@ const loginUser = async(req,res)=>{
             })
         }
         const {accessToken, refreshToken} = await generateToken(user);
+          res.cookie('accessToken', accessToken, {
+            httpOnly: true,
+            secure: process.env.NODE_ENV === 'production',
+            sameSite: 'strict',
+            maxAge: 15 * 60 * 1000 // 15 minutes
+         });
         res.status(200).json({
             success : true,
             message :'User logged in successfully',
